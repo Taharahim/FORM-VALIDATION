@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Validation</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main>
+        <form aria-describedby="Signup" class="form" id="login">
+        <fieldset class="box">
+            <h2>Sign up Form</h2>
+            
+
+            <label for="first-name">FIRSTNAME</label>
+          <input type="text" name="firstname" id="first-name" placeholder="Enter First name here"  required maxlength="20"/>
+              
+          <label for="lastname">LASTNAME</label>
+            <input type="text" name="lastname" id="lastname" placeholder="Enter Last name here"required maxlength="20"/>
+
+              <label for="email">EMAIL</label>
+              <input type="email" name="email" id="email" placeholder="Enter Email here" required  />
+        
+              
+              <label for="password">PASSWORD</label>
+              <input type="password" name="password" id="password"  placeholder="Enter Password here" required maxlength=12;/>
+              <div class="see">
+                  <button type="button" class="show show1" >show</button>
+                  </div>
+        
+              <label for="re-password">RE-PASSWORD</label>
+              <input type="password" name="password" id="re-password"    placeholder="Enter Password here" maxlength="12" />
+              <div class="see">
+                  <button type="button" class="show show2" >show</button>
+                  </div>
+              
+                <input type="date" name="dob" id="dob" />
+        
+            <select id="gender">
+                  <option hidden>GENDER</option>
+                  <option value="male">MALE</option>
+                  <option value="female">FEMALE</option>
+            </select>
+                    </div>
+                    <div class="btn">
+                        <button type="submit" id="btn">SUBMIT</button>
+                    </div>
+                <a href="login.html" id="login">LOGIN PAGE</a>
+            </fieldset>
+        </form>
+    </main>
+  </body>
+  <script src="app.js"></script>
+</html>

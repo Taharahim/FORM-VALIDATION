@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root{
+    --primary-color:#5E0006;
+    --secondary-color:#9B0F06;
+    --button-color:#D53E0F;
+    --hover-color:#EED9B9;
+}
+
+body{
+    background-color:var(--hover-color);
+}
+
+main{
+    text-align: center;
+}
+form{
+    display: flex;
+    justify-content: center;
+    margin:20px;
+}
+.box{
+width:45vw;
+display: grid;
+justify-content: center;
+grid-template-columns: repeat(1,1fr );
+background-color: var(--secondary-color);
+padding: 40px 20px;
+margin: 2px;
+}
+h2{
+    text-align: center;
+    font-size: 32px;
+    font-weight: bolder;
+    color: var(--primary-color);
+    padding: 10px;
+
+}
+input{
+    border: 1px solid var(--button-color);
+    border-radius: 25px;
+    color: var(--primary-color);
+    background-color: var(--hover-color);
+    padding: 10px 20px;
+    margin: 5px;
+}
+
+#gender{
+    border: 1px solid var(--primary-color);
+    border-radius: 25px;
+    color: var(--primary-color);
+    background-color: var(--hover-color);
+    padding: 15px 30px;
+    margin: 5px;
+}
+label{
+    text-align: left;
+    margin-left: 25px;
+}
+#btn{
+    border: 1px solid var(--primary-color);
+    border-radius: 25px;
+    color: var(--primary-color);
+    background-color: var(--button-color);
+    padding: 15px 30px;
+    margin: 5px;
+}
+#login{
+    text-decoration: none;
+    color: var(--hover-color);
+}
+.see{
+    position:relative
+}
+.show{
+    position: absolute;
+    right:28px;
+    top:-48px;
+    border-radius: 25px;
+    color: var(--primary-color);
+    background-color: var(--button-color);
+    margin: 5px;
+    padding: 8px;
+}
