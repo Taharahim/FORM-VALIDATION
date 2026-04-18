@@ -7,21 +7,23 @@
     <link rel="stylesheet" href="login.css">
 </head>
 <body>
-    <form aria-describedby="Signup" class="form" id="signup">
+    <form aria-describedby="Signup" class="form" id="login">
         <fieldset class="box">
             <h2>LOGIN Form</h2>
             <label for="email">EMAIL</label>
               <input type="email" name="email" id="email" placeholder="Enter Email here" required  />
+              <div class="error-email"></div>
         
               
               <label for="password">PASSWORD</label>
-              <input type="password" name="password" id="password"  placeholder="Enter Password here" required maxlength=12;/>
+              <input type="password" name="password" id="password"  placeholder="Enter Password here" required maxlength=12/>
+              <div class="error-password"></div>
               <div class="see">
                   <button type="button" class="show show1" >show</button>
                   </div>
         <div class="btn">
         <button type="submit" id="btn">SUBMIT</button><br>
-        <a href="index.html" id="login">SIGN UP PAGE</a>
+        <a href="index.html" id="Signup">SIGN UP PAGE</a>
          </div>
 
         </fieldset>
